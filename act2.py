@@ -1,0 +1,27 @@
+from tkinter import *
+window=Tk()
+window.title('Demo Window')
+window.geometry('400x300')
+lbl1 = Label( text = "full name",bg = "cyan",fg = "blue")
+lbl2 = Label( text = "email",bg = "cyan",fg = "blue")
+lbl3 = Label( text = "gender",bg = "cyan",fg = "blue")
+name_entry = Entry()
+email_entry = Entry()
+pass_entry = Entry(show="*")
+def display():
+  name = name_entry.get()
+  greet = "hey "+name
+  message = "\nCongratulations! you have successfully registered"
+  textbox.insert(END,greet)
+  textbox.insert(END,message)
+textbox = Text(bg= "cyan",fg ="black")
+btn = Button(text = "submit",command = display)
+lbl1.pack()
+name_entry.pack()
+lbl2.pack()
+email_entry.pack()
+lbl3.pack()
+pass_entry.pack()
+btn.pack()
+textbox.pack()
+window.mainloop()
